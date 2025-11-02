@@ -1,0 +1,435 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* code chung  */
+body{
+   font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 16px;
+ 
+}
+#main{
+     background-color: #131212;
+    padding:0 118px;
+    
+
+}
+
+.header{
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px 0;
+}
+
+.header-left {
+   
+}
+
+.heder-right {
+    display: flex;
+    gap: 46px;
+}
+
+.heder-list {
+    display: flex;
+    align-items: center;
+    gap: 27px;
+    list-style: none;
+}
+
+.list-item:hover{
+    cursor: pointer;
+    opacity: 0.8;
+}
+
+.heder-right-button {
+    height: 50px;
+    width: 204px;
+    border: 1.5px solid white;
+    border-radius: 5px;
+    color: white;
+    font-weight: 500;
+    background-color: #131212;
+}
+
+.heder-right-button:hover{
+    cursor: pointer;
+    opacity: 0.8;
+}
+/*  khối 1  */
+.box-container {
+    color: white;  
+}
+
+.box-1-h1 {
+    text-align: center;
+    margin: 112px auto 0 auto;
+    font-weight: bold;
+    font-size: 65px;
+
+}
+
+.blue-words {
+    color: #3057a1;
+}
+
+
+.box-1-p {
+    margin: 47px auto 0 auto;
+    text-align: center;
+    font-weight: 400;
+    font-size: 18px;
+}
+
+.button-grup {
+    margin: 65px auto 0 auto;
+    text-align: center;
+   
+}
+
+.button-1 {
+    /* reusable */
+    font-weight: 500;
+    font-size: 14px;
+    width: 204px;
+    height: 50px;
+    border-radius: 5pxs;
+    background-color: #3775ed;
+    color: white;
+      border: none;
+      border-radius: 5px;
+      margin-right: 23px;
+}
+
+
+.button-2 {
+    /* reusable */
+    color: white;
+    font-weight: 500;
+    font-size: 14px;
+     width: 204px;
+    height: 50px;
+    background-color: transparent;
+    border-radius: 5px;
+    border: 1px solid white;
+      
+}
+
+/* khối 2 */
+.box2 {
+    margin: 54px auto 0 auto ;
+}
+.box2-img {
+    width: 1200px;
+    height: 514px;
+    border-radius: 10px;
+}
+
+/* khối 3 */
+
+.box3 {
+    text-align: center;
+   
+    margin: 172px auto 0 auto;
+    color: white;
+
+}
+
+.box3-h2 {
+    /* reusable */
+    font-weight: bold;
+    font-size: 40px;
+}
+ 
+
+.box3-paragraphs {
+    /* reusable */
+    margin-top: 19px;
+    font-weight: 400;
+    font-size: 22px ;
+}
+
+    /* Box-4 */
+
+.box4 {
+    display: flex;    
+}
+
+.box4-img-1 {
+    margin-top: 50px;
+    width: 431.69px;
+    height: 307px;
+}
+
+.box4-img-2 {
+    margin-top: 80px;
+    margin-right: 23px;
+}
+
+.box4-img-3 {
+    margin-top: 80px;
+}
+
+/* box-5 */
+.box-5 {
+    background-color: #1a1919;
+    height: 347px;
+    margin: 24px 0 0 0;
+    text-align: center;
+    padding-top: 112px;
+    position: relative;
+    /* position: relative; */
+}
+
+.text-grup{
+     
+}
+.box-5-h2 {
+    color: white;
+    font-weight: 700;
+    font-size: 40px ;
+}
+
+.bo-5-paragraphs {
+    color: white;
+    font-weight: 400;
+    font-size: 22px ;  
+}
+
+ /* position: absolute; */
+
+.img{
+    width: 60px;
+    height: 60px; 
+}
+.img-1{
+    position: absolute;
+    top: 33px;
+    left: 96px;
+}
+
+.img-2 {
+    position: absolute;
+    top: 187px;
+    left: 36px;
+
+}
+
+.img-3 {
+    position: absolute;
+    top: 247px;
+    left: 211px;
+}
+
+.img-4 {
+    position: absolute;
+    top: 25px;
+    left: 609px;
+}
+
+.img-5 {
+    position: absolute;
+    top: 29px;
+    left: 972px;
+}
+
+.img-6 {
+    position: absolute;
+    top: 93px;
+    left: 1104px;
+}
+
+.img-7 {
+    position: absolute;
+    top: 254px;
+    left: 821px;
+}
+
+.img-8 {
+    position: absolute;
+    top: 232px;
+    left: 1049px;
+}
+
+ /* thẻ hr */
+.horizontal-lines{
+    margin-top: 90px;
+    height: 3px;
+    background-color: #1a1919;
+    border: none;
+}
+
+/* box-6 */
+.box-6 {
+    color: white;
+    
+}
+
+.box-6-h2 {
+    font-weight: bold;
+    font-size: 40px;
+    margin-bottom: 22px;
+}
+
+
+.box-6-paragraphs {
+
+     font-weight: 400;
+    font-size: 22px;
+}
+
+/*box-7-figurebox-7-figure  */
+
+.figure{
+    height: 635px; 
+    margin: 77px auto 0 auto;
+}
+ .img-big{
+    width: 282px;
+    height: 304px;
+    padding-left: 24px;
+}
+
+/* figure-button */
+.button{
+    text-align: center;
+}
+.figure-button {
+    font-weight: 500;
+    font-size: 14px;
+    width: 204px;
+    height: 50px;
+    border-radius: 5pxs;
+    background-color: #3775ed;
+    color: white;
+      border: none;
+      border-radius: 5px;
+      margin-right: 23px;
+}
+/* hr */
+.horizontal-lines-1 {
+     margin-top: 90px;
+    height: 3px;
+    background-color: #1a1919;
+    border: none;
+}
+
+/* box-8 */
+.box-8 {
+    text-align: center;
+    margin-top: 61px;
+    color: white;
+}
+
+.box-8-h2 {
+    font-weight: bold;
+    font-size: 40px;
+}
+
+
+.box-8-paragraphs{
+     font-weight: 400;
+    font-size: 22px;
+}
+
+ /* <!-- box-9-massage --> */
+.box-9 {
+    margin-top: 72px;
+    display: flex;
+    flex-wrap: wrap;
+   gap: 27px 33px;
+}
+.img-message {
+    width: 358px;
+    height: 152px;
+}
+
+/* boxx-10 */
+.box-10{
+    margin-top: 157px;
+    border-radius: 10px;
+}
+
+/* hr */
+.horizontal-lines-2{
+     margin-top: 156px;
+    height: 3px;
+    background-color: #1a1919;
+    border: none;
+
+}
+
+/* box-11 */
+.box-11 {
+    text-align: center;
+    margin-top: 55px;
+    border-radius: 10px;
+     background-color: #3775ed;
+    color: white;
+}
+
+.boxx-11-h2 {
+    padding-top: 48px;
+     font-weight: bold;
+    font-size: 40px;
+}
+
+.box-11-paragraphs {
+     margin-top: 19px;
+    font-weight: 400;
+    font-size: 22px ;
+}
+
+.box-11-button {
+    color: white;
+    font-weight: 500;
+    font-size: 14px;
+     width: 204px;
+    height: 50px;
+    background-color: black;
+    border-radius: 5px;
+    border: 0px solid white;
+   margin-top: 36px;
+   margin-bottom: 47px;
+    
+}
+
+/* hr */
+.horizontal-lines-3{
+     margin-top: 51px;
+    height: 3px;
+    background-color: #1a1919;
+    border: none;
+
+}
+
+/* footer */
+.footer {
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 79px 0 59px 0;
+}
+
+.footer-1 {
+    font-weight: 400;
+    font-size: 18px;
+}
+
+.footer-3 {
+     font-weight: 400;
+    font-size: 18px;
+}
+
+
+
+
+
+
+
